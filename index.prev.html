@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>thedonut.info | Signal Library and Knowledge Hub</title>
+  <meta name="description" content="Editorial knowledge hub for discovery traffic, newsletter capture, and intentional routing into paid DonutCorp offers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./_shared/donut-core.css" />
+  <style>
+    :root {
+      --bg0: #09070e;
+      --bg1: #101220;
+      --ink: #f7f3ea;
+      --muted: rgba(247, 243, 234, 0.74);
+      --edge: rgba(247, 243, 234, 0.18);
+      --edge-strong: rgba(247, 243, 234, 0.3);
+      --accent-a: #ffd263;
+      --accent-b: #ff703d;
+      --accent-c: #49d6ff;
+      --accent-d: #b9ff6d;
+      --surface: rgba(14, 14, 26, 0.74);
+      --surface-soft: rgba(12, 14, 28, 0.52);
+      --font-display: "Fraunces", Georgia, serif;
+      --font-title: "Space Grotesk", "Arial Black", sans-serif;
+      --font-body: "Sora", "Segoe UI", sans-serif;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      letter-spacing: 0;
+      line-height: 1.02;
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <header class="topbar shell reveal">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <span class="brand-kicker">DonutCorp Audience Unit</span>
+        <span class="brand-name">THEDONUT.INFO</span>
+      </span>
+    </a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a href="#feed">Signal Feed</a>
+      <a href="#pillars">Content Pillars</a>
+      <a href="#routes">Route to Offers</a>
+    </nav>
+    <a class="btn btn-primary" href="#feed">Read Signal Feed</a>
+  </header>
+
+  <main class="shell">
+    <section class="hero reveal">
+      <div>
+        <p class="eyebrow">Discovery Layer for the Donut Ecosystem</p>
+        <h1>Editorial depth that still routes to action.</h1>
+        <p>thedonut.info captures search and curiosity traffic with practical, readable signal notes, then guides users to the right next destination across the portfolio.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pillars">Explore Pillars</a>
+          <a class="btn btn-secondary" href="#routes">Open Routing Map</a>
+        </div>
+        <div class="pill-list">
+          <span class="pill">Long-tail SEO</span>
+          <span class="pill">Editorial trust</span>
+          <span class="pill">Offer routing</span>
+        </div>
+      </div>
+      <aside class="stat-panel">
+        <h2>Audience Targets</h2>
+        <div class="stat-grid">
+          <div class="stat"><strong>3+</strong><span>posts per week</span></div>
+          <div class="stat"><strong>1 CTA</strong><span>per article</span></div>
+          <div class="stat"><strong>+List</strong><span>email capture path</span></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section reveal" id="pillars">
+      <h2>Content Pillars</h2>
+      <div class="grid-3">
+        <article class="card">
+          <p class="meta">Pillar 01</p>
+          <h3>Attention and Focus Systems</h3>
+          <p>Actionable frameworks for concentration, routines, and execution loops.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Pillar 02</p>
+          <h3>Creative Web and Product Design</h3>
+          <p>Breakdowns of conversion-safe design patterns and implementation notes.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Pillar 03</p>
+          <h3>Digital Operations and Build Strategy</h3>
+          <p>Operating systems for creators, founders, and small teams shipping quickly.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="feed">
+      <h2>Signal Feed Preview</h2>
+      <div class="chips" data-filter-group data-target=".signal-card">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="strategy">Strategy</button>
+        <button class="chip" data-filter="design">Design</button>
+        <button class="chip" data-filter="systems">Systems</button>
+      </div>
+      <div class="grid-3">
+        <article class="card signal-card" data-tags="strategy">
+          <p class="meta">Strategy | 6 min</p>
+          <h3>One page, one conversion objective</h3>
+          <p>How to reduce message conflict and improve decisions per page visit.</p>
+        </article>
+        <article class="card signal-card" data-tags="design">
+          <p class="meta">Design | 5 min</p>
+          <h3>Expressive UI without conversion chaos</h3>
+          <p>Balancing bold visual language with clear interaction hierarchy.</p>
+        </article>
+        <article class="card signal-card" data-tags="systems">
+          <p class="meta">Systems | 8 min</p>
+          <h3>Shared event taxonomy for multi-domain stacks</h3>
+          <p>Simple tracking model that scales from one site to full portfolios.</p>
+        </article>
+        <article class="card signal-card" data-tags="strategy">
+          <p class="meta">Strategy | 4 min</p>
+          <h3>From audience note to paid offer path</h3>
+          <p>Routing readers to the right paid destination based on intent signal.</p>
+        </article>
+        <article class="card signal-card" data-tags="design">
+          <p class="meta">Design | 7 min</p>
+          <h3>Trust blocks that belong above pricing</h3>
+          <p>Where to place proof so your conversion section does less heavy lifting.</p>
+        </article>
+        <article class="card signal-card" data-tags="systems">
+          <p class="meta">Systems | 5 min</p>
+          <h3>Weekly content engine in 90 minutes</h3>
+          <p>Repeatable editorial workflow for discovery and compounding traffic.</p>
+        </article>
+      </div>
+      <p class="status-note" data-filter-status>6 visible</p>
+    </section>
+
+    <section class="section reveal" id="routes">
+      <h2>Intent-Based Routing</h2>
+      <div class="grid-3">
+        <article class="card"><p class="meta">Service Intent</p><h3>logos.cafe</h3><p>Design and build requests route to productized service offers.</p></article>
+        <article class="card"><p class="meta">Premium Guidance Intent</p><h3>thepoint.technology</h3><p>High-ticket transformation pathways for advanced users.</p></article>
+        <article class="card"><p class="meta">Product + Membership Intent</p><h3>store + institute</h3><p>Template buyers and learners route into recurring value loops.</p></article>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#">Join Signal Newsletter</a>
+        <a class="btn btn-secondary" href="https://www.donutes.me">Open waitlist path</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer reveal">
+    <p>thedonut.info v1 page design | discovery-first hub with measurable routing logic.</p>
+  </footer>
+
+  <script src="./_shared/donut-core.js"></script>
+</body>
+</html>
